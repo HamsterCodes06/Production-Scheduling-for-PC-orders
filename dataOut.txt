@@ -1,0 +1,1730 @@
+List of orders received: 
+Order ID: 0
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $43050
+Order profut = $14350
+Order ID: 1
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $53655
+Order profut = $19905
+Order ID: 2
+             PC ID: 15
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $117120
+Order profut = $25620
+Order ID: 3
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $57186
+Order profut = $20286
+Order ID: 4
+             PC ID: 10
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $93150
+Order profut = $25650
+Order ID: 5
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $18360
+Order profut = $4860
+Order ID: 6
+             PC ID: 5
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $54372
+Order profut = $20172
+Order ID: 7
+             PC ID: 12
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $89040
+Order profut = $25440
+Order ID: 8
+             PC ID: 13
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $23225
+Order profut = $8975
+Order ID: 9
+             PC ID: 12
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $97944
+Order profut = $39644
+Order ID: 10
+             PC ID: 5
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $55939
+Order profut = $18889
+Order ID: 11
+             PC ID: 14
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $115425
+Order profut = $44175
+Order ID: 12
+             PC ID: 5
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $102828
+Order profut = $40128
+Order ID: 13
+             PC ID: 6
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $31688
+Order profut = $8888
+Order ID: 14
+             PC ID: 6
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $76428
+Order profut = $25128
+Order ID: 15
+             PC ID: 4
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $8056
+Order profut = $2756
+Order ID: 16
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $3362
+Order profut = $1312
+Order ID: 17
+             PC ID: 9
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $73744
+Order profut = $24244
+Order ID: 18
+             PC ID: 9
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $60044
+Order profut = $21794
+Order ID: 19
+             PC ID: 3
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $28469
+Order profut = $11319
+Order ID: 20
+             PC ID: 12
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $98516
+Order profut = $40216
+Order ID: 21
+             PC ID: 7
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $133545
+Order profut = $45095
+Order ID: 22
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $71022
+Order profut = $27972
+Order ID: 23
+             PC ID: 12
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $44196
+Order profut = $12396
+Order ID: 24
+             PC ID: 2
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $59535
+Order profut = $12285
+Order ID: 25
+             PC ID: 2
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $92460
+Order profut = $24960
+Order ID: 26
+             PC ID: 11
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $44100
+Order profut = $14700
+Order ID: 27
+             PC ID: 12
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $17885
+Order profut = $4635
+Order ID: 28
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $28633
+Order profut = $6083
+Order ID: 29
+             PC ID: 4
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $39061
+Order profut = $9911
+Order ID: 30
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $81180
+Order profut = $19680
+Order ID: 31
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $16090
+Order profut = $5840
+Order ID: 32
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $75306
+Order profut = $30206
+Order ID: 33
+             PC ID: 14
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $75999
+Order profut = $16149
+Order ID: 34
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $68356
+Order profut = $21206
+Order ID: 35
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $18450
+Order profut = $6150
+Order ID: 36
+             PC ID: 11
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $23664
+Order profut = $8964
+Order ID: 37
+             PC ID: 5
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $48564
+Order profut = $14364
+Order ID: 38
+             PC ID: 14
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $57421
+Order profut = $20371
+Order ID: 39
+             PC ID: 11
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $82823
+Order profut = $26473
+Order ID: 40
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $79404
+Order profut = $26104
+Order ID: 41
+             PC ID: 15
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $94001
+Order profut = $23851
+Order ID: 42
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $36180
+Order profut = $9180
+Order ID: 43
+             PC ID: 9
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $68568
+Order profut = $14568
+Order ID: 44
+             PC ID: 2
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $17412
+Order profut = $3912
+Order ID: 45
+             PC ID: 13
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $45452
+Order profut = $14102
+Order ID: 46
+             PC ID: 15
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $28182
+Order profut = $6832
+Order ID: 47
+             PC ID: 12
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $37015
+Order profut = $7865
+Order ID: 48
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $19656
+Order profut = $5306
+Order ID: 49
+             PC ID: 7
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $111264
+Order profut = $38064
+Order ID: 50
+             PC ID: 9
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $92880
+Order profut = $38880
+Order ID: 51
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $52980
+Order profut = $19230
+Order ID: 52
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $20629
+Order profut = $4879
+Order ID: 53
+             PC ID: 10
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $75600
+Order profut = $21600
+Order ID: 54
+             PC ID: 14
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $17100
+Order profut = $5700
+Order ID: 55
+             PC ID: 11
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $15092
+Order profut = $5292
+Order ID: 56
+             PC ID: 11
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $12420
+Order profut = $5070
+Order ID: 57
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $80688
+Order profut = $31488
+Order ID: 58
+             PC ID: 14
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $107445
+Order profut = $24795
+Order ID: 59
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $76590
+Order profut = $24840
+Order ID: 60
+             PC ID: 3
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $60368
+Order profut = $21168
+Order ID: 61
+             PC ID: 10
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $83642
+Order profut = $25142
+Order ID: 62
+             PC ID: 10
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $7110
+Order profut = $2610
+Order ID: 63
+             PC ID: 7
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $77460
+Order profut = $16460
+Order ID: 64
+             PC ID: 3
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $85995
+Order profut = $19845
+Order ID: 65
+             PC ID: 3
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $30870
+Order profut = $8820
+Order ID: 66
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $74404
+Order profut = $29304
+Order ID: 67
+             PC ID: 5
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $25137
+Order profut = $5187
+Order ID: 68
+             PC ID: 4
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $8532
+Order profut = $3232
+Order ID: 69
+             PC ID: 4
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $36672
+Order profut = $15472
+Order ID: 70
+             PC ID: 12
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $124497
+Order profut = $52947
+Order ID: 71
+             PC ID: 9
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $34218
+Order profut = $13968
+Order ID: 72
+             PC ID: 10
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $38896
+Order profut = $9646
+Order ID: 73
+             PC ID: 15
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $54168
+Order profut = $17568
+Order ID: 74
+             PC ID: 7
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $67405
+Order profut = $15555
+Order ID: 75
+             PC ID: 2
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $40590
+Order profut = $15840
+Order ID: 76
+             PC ID: 4
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $68760
+Order profut = $29010
+Order ID: 77
+             PC ID: 10
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $72754
+Order profut = $23254
+Order ID: 78
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $5288
+Order profut = $1188
+Order ID: 79
+             PC ID: 14
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $83780
+Order profut = $26780
+Order ID: 80
+             PC ID: 11
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $35035
+Order profut = $8085
+Order ID: 81
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $52575
+Order profut = $21825
+Order ID: 82
+             PC ID: 12
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $17808
+Order profut = $7208
+Order ID: 83
+             PC ID: 10
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $37125
+Order profut = $12375
+Order ID: 84
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $82472
+Order profut = $23972
+Order ID: 85
+             PC ID: 14
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $137640
+Order profut = $52140
+Order ID: 86
+             PC ID: 11
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $111132
+Order profut = $44982
+Order ID: 87
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $41328
+Order profut = $16728
+Order ID: 88
+             PC ID: 15
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $57096
+Order profut = $20496
+Order ID: 89
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $46494
+Order profut = $17794
+Order ID: 90
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $8670
+Order profut = $2520
+Order ID: 91
+             PC ID: 3
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $62475
+Order profut = $20825
+Order ID: 92
+             PC ID: 7
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $9454
+Order profut = $3354
+Order ID: 93
+             PC ID: 13
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $115425
+Order profut = $44175
+Order ID: 94
+             PC ID: 11
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $93061
+Order profut = $22011
+Order ID: 95
+             PC ID: 4
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $87768
+Order profut = $26818
+Order ID: 96
+             PC ID: 5
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $129276
+Order profut = $49476
+Order ID: 97
+             PC ID: 6
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $64638
+Order profut = $24738
+Order ID: 98
+             PC ID: 10
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $68400
+Order profut = $23400
+Order ID: 99
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $30540
+Order profut = $10040
+Order ID: 100
+             PC ID: 13
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $47424
+Order profut = $10374
+Order ID: 101
+             PC ID: 3
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $17760
+Order profut = $5510
+Order ID: 102
+             PC ID: 4
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $88366
+Order profut = $27416
+Order ID: 103
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $83525
+Order profut = $32275
+Order ID: 104
+             PC ID: 13
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $59728
+Order profut = $14128
+Order ID: 105
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $41034
+Order profut = $12334
+Order ID: 106
+             PC ID: 12
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $62328
+Order profut = $25228
+Order ID: 107
+             PC ID: 13
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $45480
+Order profut = $11280
+Order ID: 108
+             PC ID: 15
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $22265
+Order profut = $7015
+Order ID: 109
+             PC ID: 7
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $44739
+Order profut = $17289
+Order ID: 110
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $108360
+Order profut = $45360
+Order ID: 111
+             PC ID: 4
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $128790
+Order profut = $49290
+Order ID: 112
+             PC ID: 6
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $39182
+Order profut = $7832
+Order ID: 113
+             PC ID: 6
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $46706
+Order profut = $15356
+Order ID: 114
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $14020
+Order profut = $5820
+Order ID: 115
+             PC ID: 5
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $39216
+Order profut = $16416
+Order ID: 116
+             PC ID: 4
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $33390
+Order profut = $6890
+Order ID: 117
+             PC ID: 5
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $35397
+Order profut = $9747
+Order ID: 118
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $68850
+Order profut = $28350
+Order ID: 119
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $59997
+Order profut = $12747
+Order ID: 120
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $50524
+Order profut = $15674
+Order ID: 121
+             PC ID: 9
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $58320
+Order profut = $17820
+Order ID: 122
+             PC ID: 13
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $4360
+Order profut = $1510
+Order ID: 123
+             PC ID: 3
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $73549
+Order profut = $26999
+Order ID: 124
+             PC ID: 11
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $51272
+Order profut = $19422
+Order ID: 125
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $3567
+Order profut = $1517
+Order ID: 126
+             PC ID: 15
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $26535
+Order profut = $11285
+Order ID: 127
+             PC ID: 3
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $101712
+Order profut = $42912
+Order ID: 128
+             PC ID: 11
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $114660
+Order profut = $41160
+Order ID: 129
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $75306
+Order profut = $30206
+Order ID: 130
+             PC ID: 15
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $137982
+Order profut = $49532
+Order ID: 131
+             PC ID: 10
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $72000
+Order profut = $27000
+Order ID: 132
+             PC ID: 15
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $110214
+Order profut = $30914
+Order ID: 133
+             PC ID: 14
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $23655
+Order profut = $9405
+Order ID: 134
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $69741
+Order profut = $14391
+Order ID: 135
+             PC ID: 5
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $11115
+Order profut = $2565
+Order ID: 136
+             PC ID: 5
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $27186
+Order profut = $10086
+Order ID: 137
+             PC ID: 9
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $68840
+Order profut = $23840
+Order ID: 138
+             PC ID: 13
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $15160
+Order profut = $3760
+Order ID: 139
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $42552
+Order profut = $17952
+Order ID: 140
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $49856
+Order profut = $17056
+Order ID: 141
+             PC ID: 4
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $60420
+Order profut = $20670
+Order ID: 142
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $71942
+Order profut = $18642
+Order ID: 143
+             PC ID: 10
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $21732
+Order profut = $8232
+Order ID: 144
+             PC ID: 10
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $57375
+Order profut = $19125
+Order ID: 145
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $59413
+Order profut = $16663
+Order ID: 146
+             PC ID: 12
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $20988
+Order profut = $5088
+Order ID: 147
+             PC ID: 13
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $85859
+Order profut = $20309
+Order ID: 148
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $81732
+Order profut = $34482
+Order ID: 149
+             PC ID: 7
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $128100
+Order profut = $36600
+Order ID: 150
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $54768
+Order profut = $21968
+Order ID: 151
+             PC ID: 0
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $46896
+Order profut = $14096
+Order ID: 152
+             PC ID: 3
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $55116
+Order profut = $11016
+Order ID: 153
+             PC ID: 6
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $96330
+Order profut = $22230
+Order ID: 154
+             PC ID: 13
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $26334
+Order profut = $6384
+Order ID: 155
+             PC ID: 6
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $71584
+Order profut = $25984
+Order ID: 156
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $43470
+Order profut = $11970
+Order ID: 157
+             PC ID: 2
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $33660
+Order profut = $8910
+Order ID: 158
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $43470
+Order profut = $11970
+Order ID: 159
+             PC ID: 14
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $33084
+Order profut = $7434
+Order ID: 160
+             PC ID: 3
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $59535
+Order profut = $22785
+Order ID: 161
+             PC ID: 7
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $700
+Order value = $33306
+Order profut = $11956
+Order ID: 162
+             PC ID: 4
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $119886
+Order profut = $43036
+Order ID: 163
+             PC ID: 5
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $45480
+Order profut = $11280
+Order ID: 164
+             PC ID: 8
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $400
+Order value = $79200
+Order profut = $30000
+Order ID: 165
+             PC ID: 1
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $37620
+Order profut = $12870
+Order ID: 166
+             PC ID: 13
+Required Componenets: 
+        IMD CPU 5GHz  (cost = $1500.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $78660
+Order profut = $21660
+Order ID: 167
+             PC ID: 6
+Required Componenets: 
+     Pintel CPU 5GHz  (cost = $1500.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $600
+Order value = $19152
+Order profut = $7752
+Order ID: 168
+             PC ID: 3
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $600
+Order value = $12640
+Order profut = $2840
+Order ID: 169
+             PC ID: 9
+Required Componenets: 
+        IMD CPU 3GHz  (cost = $1000.00)
+                         IMD motherboard  (cost = $250.00)
+                             Memory 16GB  (cost = $100.00)
+                           Hard disk 2TB  (cost = $400.00)
+Running cost per unit = $500
+Order value = $30375
+Order profut = $10125
+Order ID: 170
+             PC ID: 2
+Required Componenets: 
+     Pintel CPU 3GHz  (cost = $1000.00)
+                      Pintel motherboard  (cost = $250.00)
+                             Memory 32GB  (cost = $200.00)
+                           Hard disk 1TB  (cost = $300.00)
+Running cost per unit = $500
+Order value = $74803
+Order profut = $32053
+Total orders for the whole bundle: 171
+Proposed schedule: 
+Total orders in the schedule: 0
+Total cycles to be used in the schedule: 6291168
+PCs to be produced in the schedule: 
+
+Components needed for the schedule:
+
+
+Orders to be cancelled based on the schedule:
+[0, 8, 14, [1, 1, 15, [2, 15, 30, [3, 0, 18, [4, 10, 30, [5, 1, 6, [6, 5, 12, [7, 12, 24, [8, 13, 5, [9, 12, 22, [10, 5, 13, [11, 14, 25, [12, 5, 22, [13, 6, 8, [14, 6, 18, [15, 4, 2, [16, 0, 1, [17, 9, 22, [18, 9, 17, [19, 3, 7, [20, 12, 22, [21, 7, 29, [22, 0, 21, [23, 12, 12, [24, 2, 21, [25, 2, 30, [26, 11, 12, [27, 12, 5, [28, 8, 11, [29, 4, 11, [30, 0, 30, [31, 0, 5, [32, 0, 22, [33, 14, 21, [34, 0, 23, [35, 0, 6, [36, 11, 6, [37, 5, 12, [38, 14, 13, [39, 11, 23, [40, 8, 26, [41, 15, 23, [42, 1, 12, [43, 9, 24, [44, 2, 6, [45, 13, 11, [46, 15, 7, [47, 12, 11, [48, 8, 7, [49, 7, 24, [50, 9, 24, [51, 1, 15, [52, 1, 7, [53, 10, 24, [54, 14, 4, [55, 11, 4, [56, 11, 3, [57, 8, 24, [58, 14, 29, [59, 1, 23, [60, 3, 16, [61, 10, 26, [62, 10, 2, [63, 7, 20, [64, 3, 27, [65, 3, 9, [66, 8, 22, [67, 5, 7, [68, 4, 2, [69, 4, 8, [70, 12, 27, [71, 9, 9, [72, 10, 13, [73, 15, 12, [74, 7, 17, [75, 2, 11, [76, 4, 15, [77, 10, 22, [78, 0, 2, [79, 14, 20, [80, 11, 11, [81, 8, 15, [82, 12, 4, [83, 10, 11, [84, 1, 26, [85, 14, 30, [86, 11, 27, [87, 0, 12, [88, 15, 12, [89, 0, 14, [90, 0, 3, [91, 3, 17, [92, 7, 2, [93, 13, 25, [94, 11, 29, [95, 4, 23, [96, 5, 28, [97, 6, 14, [98, 10, 20, [99, 8, 10, [100, 13, 13, [101, 3, 5, [102, 4, 23, [103, 8, 25, [104, 13, 16, [105, 0, 14, [106, 12, 14, [107, 13, 12, [108, 15, 5, [109, 7, 9, [110, 1, 28, [111, 4, 30, [112, 6, 11, [113, 6, 11, [114, 0, 4, [115, 5, 8, [116, 4, 10, [117, 5, 9, [118, 1, 18, [119, 1, 21, [120, 8, 17, [121, 9, 18, [122, 13, 1, [123, 3, 19, [124, 11, 13, [125, 8, 1, [126, 15, 5, [127, 3, 24, [128, 11, 30, [129, 8, 22, [130, 15, 29, [131, 10, 20, [132, 15, 26, [133, 14, 5, [134, 8, 27, [135, 5, 3, [136, 5, 6, [137, 9, 20, [138, 13, 4, [139, 0, 12, [140, 0, 16, [141, 4, 15, [142, 8, 26, [143, 10, 6, [144, 10, 17, [145, 1, 19, [146, 12, 6, [147, 13, 23, [148, 1, 21, [149, 7, 30, [150, 0, 16, [151, 0, 16, [152, 3, 18, [153, 6, 26, [154, 13, 7, [155, 6, 16, [156, 1, 14, [157, 2, 11, [158, 1, 14, [159, 14, 9, [160, 3, 15, [161, 7, 7, [162, 4, 29, [163, 5, 12, [164, 8, 24, [165, 1, 11, [166, 13, 20, [167, 6, 4, [168, 3, 4, [169, 9, 9, [170, 2, 19, Total cancelled orders: 171
+---------------------------------------------------
+---------------------------------------------------
+---------------------------------------------------
+Total profit (without CPU discount): $0
+Total profit (with CPU discount): $0
+---------------------------------------------------
+---------------------------------------------------
+---------------------------------------------------
